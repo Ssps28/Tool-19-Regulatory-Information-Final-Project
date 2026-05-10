@@ -5,7 +5,6 @@ import os
 app = Flask(__name__)
 CORS(app)
 
-# Register all route blueprints
 from routes.describe import describe_bp
 from routes.recommend import recommend_bp
 from routes.report import report_bp
